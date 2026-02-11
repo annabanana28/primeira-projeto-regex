@@ -1,0 +1,7 @@
+.card {
+    border: 3px solid #e600c7;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    background-color: white;
+}
